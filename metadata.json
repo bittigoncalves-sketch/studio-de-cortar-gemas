@@ -1,0 +1,8 @@
+{
+  "name": "Gem Cutter Studio Pro",
+  "description": "Professional CAD/CAM-style 3D application for training, analysis, and planning of gemstone cutting and facet editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
